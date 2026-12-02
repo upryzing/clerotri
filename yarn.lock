@@ -8154,6 +8154,27 @@ __metadata:
   languageName: node
   linkType: hard
 
+"react-native-unistyles@patch:react-native-unistyles@npm%3A3.9.0#~/.yarn/patches/react-native-unistyles-npm-3.9.0-3016d32c1c.patch":
+  version: 3.9.0
+  resolution: "react-native-unistyles@patch:react-native-unistyles@npm%3A3.9.0#~/.yarn/patches/react-native-unistyles-npm-3.9.0-3016d32c1c.patch::version=3.9.0&hash=9c7859"
+  dependencies:
+    "@babel/types": "npm:7.29.8"
+  peerDependencies:
+    "@react-native/normalize-colors": "*"
+    react: "*"
+    react-native: ">=0.85.0"
+    react-native-edge-to-edge: "*"
+    react-native-nitro-modules: "*"
+    react-native-reanimated: "*"
+  peerDependenciesMeta:
+    react-native-edge-to-edge:
+      optional: true
+    react-native-reanimated:
+      optional: true
+  checksum: 10c0/bd13efbf52872701ff25868ed435dbf3168cddd26fb40f7238f0e106fda0b2b3de0a0184cc2d182e9f24cd5a20012d252d98926c13bce4809bfca7d14cfcf524
+  languageName: node
+  linkType: hard
+
 "react-native-web@npm:^0.19.13":
   version: 0.19.13
   resolution: "react-native-web@npm:0.19.13"
@@ -8682,7 +8703,7 @@ __metadata:
     react-native-safe-area-context: "npm:^5.11.1"
     react-native-svg: "npm:^15.16.1"
     react-native-svg-transformer: "npm:^1.5.3"
-    react-native-unistyles: "npm:3.9.0"
+    react-native-unistyles: "patch:react-native-unistyles@npm%3A3.9.0#~/.yarn/patches/react-native-unistyles-npm-3.9.0-3016d32c1c.patch"
     react-native-web: "npm:^0.19.13"
     react-native-worklets: "npm:^0.13.1"
     react-test-renderer: "npm:19.2.3"

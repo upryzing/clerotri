@@ -1,0 +1,15 @@
+diff --git a/android/build.gradle b/android/build.gradle
+index 85103f288956d3844af9d716001b92fde2ee1262..dcc313787d74480dd1d141fcae55e39c0c729f0c 100644
+--- a/android/build.gradle
++++ b/android/build.gradle
+@@ -93,6 +93,10 @@ android {
+     compileSdkVersion safeExtGet('compileSdkVersion', 35)
+     namespace "com.unistyles"
+ 
++    if (rootProject.hasProperty("ndkVersion")) {
++        ndkVersion rootProject.ext.ndkVersion
++    }
++
+     defaultConfig {
+         buildConfigField "boolean", "IS_NEW_ARCHITECTURE_ENABLED", isNewArchitectureEnabled().toString()
+         minSdkVersion safeExtGet('minSdkVersion', 24)
