@@ -44,15 +44,15 @@ const InstanceSwitcher = ({callback}: {callback: () => void}) => {
       const req = await fetch(url);
       console.log('[LOGINSETTINGS] Request succeeded!');
       const data = await req.json();
-      if (data.revolt && data.features) {
-        console.log('[LOGINSETTINGS] This looks like a Revolt instance!');
+      if ((data.stoat || data.revolt) && data.features) {
+        console.log('[LOGINSETTINGS] This looks like a Stoat/Revolt instance!');
         setTestResponse('valid');
         if (returnIfSuccessful) {
           return true;
         }
       } else {
         console.log(
-          "[LOGINSETTINGS] This doesn't look like a Revolt instance...",
+          "[LOGINSETTINGS] This doesn't look like a Stoat/Revolt instance...",
         );
         setTestResponse('invalid');
       }
@@ -105,9 +105,9 @@ const InstanceSwitcher = ({callback}: {callback: () => void}) => {
             {testResponse ? (
               <Text style={{textAlign: 'center', marginHorizontal: 30}}>
                 {testResponse === 'valid'
-                  ? 'This looks like a Revolt instance!'
+                  ? 'This looks like a Stoat/Revolt instance!'
                   : testResponse === 'invalid'
-                    ? "This doesn't look like a Revolt instance..."
+                    ? "This doesn't look like a Stoat/Revolt instance..."
                     : testResponse === 'notJSON'
                       ? "Could not parse response. Make sure you're linking to the API URL!"
                       : testResponse === 'requestFailed'
