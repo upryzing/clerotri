@@ -136,7 +136,7 @@ const ServerChannelList = observer((props: ServerChannelListProps) => {
     }
 
     setUncategorisedChannels(channels);
-  }, [props.currentServer]);
+  }, [props.currentServer.channel_ids, props.currentServer.categories]);
 
   return (
     <>
