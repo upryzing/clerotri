@@ -193,6 +193,8 @@ tasks.whenTaskAdded { task ->
 
 // strip build IDs
 afterEvaluate {
-    apply from: '../strip-build-ids.gradle'
+    if (!project.gradle.startParameter.taskNames.contains("app:installDebug")) {
+        apply from: '../strip-build-ids.gradle'
+    }
 }
 
