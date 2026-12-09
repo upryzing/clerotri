@@ -44,7 +44,7 @@ jobs:
       - name: Fix paths in index.html
         run: sed -i -E 's/\/assets/\.\/assets/gm;t' dist/web/index.html
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           # Upload built files
           path: './dist/web/'
