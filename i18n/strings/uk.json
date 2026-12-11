@@ -69,7 +69,11 @@
             "create_channel": "Створити канал",
             "copy_invite": "Скопіювати запрошення",
             "delete": "Видалити",
-            "save": "Зберегти"
+            "save": "Зберегти",
+            "ban": "Бан",
+            "block": "Заблокувати",
+            "kick": "Викинути",
+            "unblock": "Розблокувати"
         },
         "login": {
             "forms": {
@@ -133,6 +137,10 @@
             "new_invite": {
                 "header": "Запрошення створено",
                 "body": "Ось тут ваше посилання на запрошення:"
+            },
+            "confirm_block": {
+                "header": "Заблокувати цього користувача?",
+                "header_unblock": "Розблокувати цього користувача?"
             }
         },
         "permissions": {
@@ -498,7 +506,7 @@
         },
         "home": {
             "description": "Змахніть від лівого краю екрана або натисніть на три лінії, щоб відкрити сервери й повідомлення!",
-            "join_lounge": "Зайти в кімнатау Revolt",
+            "join_lounge": "Зайти в кімнатау Stoat",
             "open_lounge": "Відкрити кімнату Revolt",
             "open_settings": "Відкрити налаштування",
             "join_clerotri": "Зайти на сервер Clerotri",
@@ -558,10 +566,15 @@
             "Translator": "Перекладач",
             "Developer": "Розробник Revolt",
             "PlatformModeration": "Модератор Платформи",
-            "ResponsibleDisclosure": "Відповідальність розкрито питанням безпеки"
+            "ResponsibleDisclosure": "Відповідальність розкрито питанням безпеки",
+            "ActiveSupporter": "Активні прихильники"
         },
         "custom_badges": {
             "clerotri_dev": "Розробник Clerotri"
+        },
+        "changelog": {
+            "header_newly_updated": "Clerotri було оновлено до v{{version}}",
+            "donate": "Задонатити"
         }
     }
 }
